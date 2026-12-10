@@ -11,7 +11,7 @@
 
    ```sh
    git submodule add https://github.com/Alex-Tsarenko/pdtech.git pdtech
-   git commit -m "added pdtech submodule"
+   git commit -m "added pdtech submodule" .gitmodules pdtech
    ```
    
 2. Подключите правила в инструкциях агента основного проекта:
@@ -22,9 +22,11 @@
    Правила, специфичные для проекта (задачи, стек, API), пишите в `AGENTS.md`
    или `CLAUDE.md` в корне основного проекта, а не в `pdtech/AGENTS.md`.
 
-3. Документы режимов (`docs/reqs.md`, `docs/specs.md`) создаются в основном
-   проекте.
+3. Документы отражающие текущее состояние основного проекта (`docs/reqs.md`, `docs/specs.md`) создаются в superproject.
 
+4. Документы текущей задачи создаются по каталогу на задачу:
+   `docs/tasks/<task>/reqs.md` и `docs/tasks/<task>/specs.md`. 
+   
 Клонирование проекта вместе с сабмодулем:
 
 ```sh
@@ -37,7 +39,7 @@ git submodule update --init
 
 ```sh
 git submodule update --remote pdtech
-git commit -am "updated pdtech"
+git commit -m "updated pdtech" pdtech
 ```
 
 ## Стадии разработки
