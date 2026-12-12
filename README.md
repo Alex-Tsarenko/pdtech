@@ -14,8 +14,8 @@
 3. Документы отражающие текущее состояние основного проекта создаются в superproject:
    `docs/reqs.md`, `docs/specs.md`.
 
-4. Документы текущей задачи создаются в папке `docs/current_tasks`:
-   `docs/current_tasks/reqs.md` и `docs/tasks/<task>/specs.md`. 
+4. Документы текущей задачи создаются в папке `docs/current_task`:
+   `docs/current_task/reqs.md` и `docs/current_task/specs.md`. 
 
 5. После принятия текущей задачи происходит обновление `docs/reqs.md`, `docs/specs.md`
-   и очистка `docs/current_tasks/reqs.md` и `docs/tasks/<task>/specs.md`. 
+   и очистка `docs/current_task/reqs.md` и `docs/current_task/specs.md`. 
